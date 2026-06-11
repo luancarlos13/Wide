@@ -19,6 +19,6 @@ Este projeto consiste em uma landing page moderna e totalmente responsiva, desen
 
 ## 🖇️ Links
 
-Repositório: 
+Repositório: https://github.com/luancarlos13/Wide
 
-Deploy do Projeto: 
+Deploy do Projeto: https://luancarlos13.github.io/Wide/
